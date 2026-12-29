@@ -1,0 +1,2 @@
+# Rawdogging - Programming
+Hello, if you're reading this, that means you're facing the same problem, which is AI Psychosis, where you rely too much on AI for coding to the point that you lost the abillities to code on your own. The best way to fix this is to study it manually (Caveman style) like reading programming textbook. You can use my repo to study Python, but its still a bit messy.
